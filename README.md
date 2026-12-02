@@ -32,6 +32,9 @@
 | [kubernetes-gitlab.md](kubernetes-gitlab.md) | Kubernetes（Ubuntu） | 在 K8s 上用 Helm 部署极狐 GitLab（外置 PostgreSQL / Redis / MinIO，国内镜像源） |
 | [kubernetes-gitlab-runner.md](kubernetes-gitlab-runner.md) | Kubernetes（Ubuntu） | 在 K8s 上用 Helm 部署 GitLab Runner（kubernetes 执行器，3 副本，标签路由，国内镜像源） |
 | [linux-gitlab.md](linux-gitlab.md) | Linux（Ubuntu） | 独立 Docker 部署 GitLab CE（不接入 K8s，国内镜像源） |
+| [linux-portainer.md](linux-portainer.md) | Linux（Ubuntu） | Portainer CE 容器管理台（固定版本、bind mount 数据、管理员初始化与加固） |
+| [linux-n8n.md](linux-n8n.md) | Linux（Ubuntu） | n8n 工作流自动化（加密密钥、健康检查修复、Webhook 与备份） |
+| [linux-langflow.md](linux-langflow.md) | Linux（Ubuntu） | Langflow 低代码 LLM 编排（超级用户、数据卷与验证） |
 | [kubernetes-argocd.md](kubernetes-argocd.md) | Kubernetes（Ubuntu） | 在 K8s 上用 Helm 部署 Argo CD（GitOps 持续交付，NodePort + 国内镜像源） |
 | [kubernetes-argocd-install.sh](kubernetes-argocd-install.sh) | Kubernetes（Ubuntu） | Argo CD 一键安装脚本（镜像源 → 渲染校验 → 安装/升级 → TLS → 验证，幂等） |
 | [kubernetes-ingress-cert-manager.md](kubernetes-ingress-cert-manager.md) | Kubernetes（Ubuntu） | 部署 ingress-nginx + cert-manager，用自建 CA 签证书（域名入口 + 自动签发） |
@@ -222,6 +225,17 @@ OLLAMA_ORIGINS 收紧为 https://myapp.example.com。
 2. 收紧配置：把 OLLAMA_ORIGINS 从 * 改为 https://myapp.example.com 并重启服务。
 3. 排障：ollama 服务起不来，按 linux-ollama.md 第 5 章查日志定位（先确认 ollama 用户是否存在）。
 ```
+
+### Portainer / n8n / Langflow（linux-portainer.md / linux-n8n.md / linux-langflow.md）
+
+```text
+1. 部署：按三本手册分别用 Compose 部署，参数写入各自的 .tmp-<组件>.env（chmod 600），执行前向我确认参数区。
+2. 验证：按各手册「验证部署」跑健康端点与端口归属检查，汇报结果。
+3. 加固：登录后改掉初始口令，确认端口只绑业务 IP（ufw 未启用时局域网可直接访问）。
+4. 排障：服务 unhealthy / 页面打不开 / Cookie 失效，按各手册附录 B 定位。
+```
+
+预期行为：镜像固定 tag（禁用 `:latest`）；数据落命名卷或宿主目录，不用匿名卷；真实口令与 n8n 加密密钥只写 `.tmp-*`、不入库；删除卷 / `down -v` / 改绑 `0.0.0.0` 前先确认。
 
 ### 安全实验环境（labs/）
 
