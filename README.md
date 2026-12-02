@@ -11,7 +11,7 @@
   - `windows-*.md` — Windows 环境（PowerShell / git bash）
   - `others-*.md` — 跨平台 / 未归类（如 IDE 接入配置）
   - `labs/` — 安全实验环境手册集（漏洞靶场 / MCP / A2A / K8s 攻击场景等），编号成体系；单篇亦可独立执行
-  - `agent-rules/` — Agent 交互规则：[global-interaction-rule.md](agent-rules/global-interaction-rule.md) 为规范源；[enhance-prompt/](agent-rules/enhance-prompt/) 为跨 IDE 部署包（同内容副本 + `bootstrap.sh` / `bootstrap.ps1`，从规范库同步到本机 `~/.agent-rules`）
+  - `agent-rules/` — Agent 交互规则：[enhance-prompt/](agent-rules/enhance-prompt/) 为跨 IDE 部署包（`global-interaction-rule.md` 规范源 + `bootstrap.sh` / `bootstrap.ps1`，从规范库同步到本机 `~/.agent-rules`）；[11-stage-mainline/](agent-rules/11-stage-mainline/) 为可移植的 11 阶段标准主线规范包（IDE / 项目无关，占位符配置）
 - `.tmp-*` — 含密钥/临时值的文件，不提交仓库。
 
 ## 手册目录
