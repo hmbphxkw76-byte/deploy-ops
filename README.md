@@ -20,7 +20,6 @@
 | --- | --- | --- |
 | [linux-docker.md](linux-docker.md) | Linux（Ubuntu）/ Windows | 安装 Docker、镜像加速、空间清理（含验证脚本） |
 | [kali-docker.md](kali-docker.md) | Linux（Kali） | Kali / Debian 安装 Docker CE 与 Compose 插件 |
-| [kali-gitlab-runner.md](kali-gitlab-runner.md) | Linux（Kali） | 安装 GitLab Runner、注册到自建 GitLab 与流水线冒烟 |
 | [kali-cisco-ai-defense.md](kali-cisco-ai-defense.md) | Linux（Kali） | Cisco AI Defense 扫描工具集（mcp/skill/a2a-scanner、aibom） |
 | [linux-ollama.md](linux-ollama.md) | Linux（Ubuntu） | 部署 Ollama 离线包与 systemd 服务 |
 | [linux-npm.md](linux-npm.md) | Linux（Ubuntu） | Node.js（nvm）安装、npm 镜像配置与排障 |

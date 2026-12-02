@@ -550,7 +550,6 @@ rm -f "$WORK_DIR/values.yaml" "$WORK_DIR/.glrt-token"
 ## 关联文档
 
 - [kubernetes-gitlab.md](kubernetes-gitlab.md)：GitLab 本体的 K8s 部署与对象存储配置
-- [kali-gitlab-runner.md](kali-gitlab-runner.md)：docker 执行器 Runner（systemd）部署与流水线冒烟
 - [linux-kubernetes.md](linux-kubernetes.md)：K8s 集群与节点规划
 - [kubernetes-harbor.md](kubernetes-harbor.md)：Harbor 私有镜像仓库（CI 推送目标）
 - [kubernetes-argocd.md](kubernetes-argocd.md)：Argo CD（CI 交付闭环）

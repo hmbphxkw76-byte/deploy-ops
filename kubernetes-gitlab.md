@@ -859,7 +859,7 @@ kubectl -n gitlab rollout restart deploy/gitlab-webservice-default deploy/gitlab
 kubectl -n gitlab rollout status deploy/gitlab-webservice-default --timeout=420s
 ```
 
-> 同步更新 `/root/gitlab-deploy/object-storage-connection.yaml`，避免下次重建 Secret 时丢失。端到端验证见 [kali-gitlab-runner.md](kali-gitlab-runner.md) 第 9 节。
+> 同步更新 `/root/gitlab-deploy/object-storage-connection.yaml`，避免下次重建 Secret 时丢失。端到端流水线冒烟见 [kubernetes-gitlab-runner.md](kubernetes-gitlab-runner.md) 第 4.3 节。
 
 ---
 
