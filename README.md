@@ -40,6 +40,7 @@
 | [kubernetes-cluster-health.md](kubernetes-cluster-health.md) | Kubernetes（Ubuntu） | 集群健康排查与自愈（凭据漂移 401 / 节点重启残留 / 组件 NotReady 的判别与修复） |
 | [kubernetes-cluster-audit.sh](kubernetes-cluster-audit.sh) | Kubernetes（Ubuntu） | 集群健康与凭据一致性只读审计（节点 / Pod / DaemonSet / Argo CD / 凭据同步） |
 | [windows-kubectl.md](windows-kubectl.md) | Windows | 安装 kubectl、取回并配置 kubeconfig 直连集群（含 PowerShell 踩坑与安全） |
+| [windows-strata-cloud-default.md](windows-strata-cloud-default.md) | Windows | Strata 桌面版默认走云 API 模型（幂等补丁脚本 + 验证 / 换机迁移 / 版本更新重打） |
 | [ingress/](ingress/) | Kubernetes（Ubuntu） | 上述部署的 values 与清单（ingress-nginx / cert-manager / ClusterIssuer / Argo CD Ingress / 验证脚本） |
 | [others-vscode-claude.md](others-vscode-claude.md) | Windows / Kali | VSCode + Claude Code 接入硅基流动（DeepSeek）的安装与配置 |
 
@@ -206,6 +207,17 @@ OLLAMA_ORIGINS 收紧为 https://myapp.example.com。
 ```
 
 预期行为：客户端与服务端 minor 版本对齐；`--kubeconfig` 变量加引号；凭据不入库、不外泄；危险操作先确认。
+
+### Strata 默认云模型（windows-strata-cloud-default.md）
+
+```text
+1. 安装：在新 Windows 机器上装好 Strata 0.2.23，设置 → 模型里添加 NVIDIA 提供商（填好 API 密钥）。
+2. 补丁：完全退出 Strata 后运行 scripts/strata-cloud-default.mjs（先 --dry-run），再启动验证。
+3. 换机：拷贝 .strata\data\model-providers.json（含密钥，注意保密）与 chats\，重新打补丁。
+4. 排障：界面卡在「正在连接本地引擎…」或设置页空白，按手册第 6 章核对单实例与硬件探测两项。
+```
+
+预期行为：新聊天默认 `moonshotai/kimi-k3.1-pro`；补丁幂等、可 `--restore`；Strata 更新覆盖后按第 7 章重打；密钥不打印、不入库。
 
 ### 集群健康排查与自愈（kubernetes-cluster-health.md）
 
