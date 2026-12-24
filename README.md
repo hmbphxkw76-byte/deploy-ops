@@ -11,7 +11,7 @@
   - `windows-*.md` — Windows 环境（PowerShell / git bash）
   - `others-*.md` — 跨平台 / 未归类（如 IDE 接入配置）
   - `labs/` — 安全实验环境手册集（漏洞靶场 / MCP / A2A / K8s 攻击场景等），编号成体系；单篇亦可独立执行
-  - `agent-rules/` — Agent 交互规则：[enhance-prompt/](agent-rules/enhance-prompt/) 为跨 IDE 部署包（`global-interaction-rule.md` 规范源 + `bootstrap.sh` / `bootstrap.ps1`，从规范库同步到本机 `~/.agent-rules`）；[11-stage-mainline/](agent-rules/11-stage-mainline/) 为可移植的 11 阶段标准主线规范包（IDE / 项目无关，占位符配置）
+  - `agent-rules/` — Agent 交互规则：[enhance-prompt/](agent-rules/enhance-prompt/) 为跨 IDE 部署包（`global-interaction-rule.md` 规范源 + `bootstrap.sh` / `bootstrap.ps1`，从规范库同步到本机 `~/.agent-rules`）；[11-stage-mainline/](agent-rules/11-stage-mainline/) 为可移植的 11 阶段标准主线规范包（IDE / 项目无关，占位符配置，见 [portable-11-stage-mainline-spec-pack.md](agent-rules/11-stage-mainline/portable-11-stage-mainline-spec-pack.md)）
 - `.tmp-*` — 含密钥/临时值的文件，不提交仓库。
 
 ## 手册目录
@@ -21,6 +21,8 @@
 | [linux-docker.md](linux-docker.md) | Linux（Ubuntu）/ Windows | 安装 Docker、镜像加速、空间清理（含验证脚本） |
 | [kali-docker.md](kali-docker.md) | Linux（Kali） | Kali / Debian 安装 Docker CE 与 Compose 插件 |
 | [kali-cisco-ai-defense.md](kali-cisco-ai-defense.md) | Linux（Kali） | Cisco AI Defense 扫描工具集（mcp/skill/a2a-scanner、aibom） |
+| [kali-viper.md](kali-viper.md) | Linux（Kali） | VIPER AI 红队平台部署与监听回连最佳实践（Docker / host 网络） |
+| [linux-viper.md](linux-viper.md) | Linux（Kali） | VIPER 平台部署与运维 Runbook（内网实验机实操版，IP 自适应） |
 | [linux-ollama.md](linux-ollama.md) | Linux（Ubuntu） | 部署 Ollama 离线包与 systemd 服务 |
 | [linux-npm.md](linux-npm.md) | Linux（Ubuntu） | Node.js（nvm）安装、npm 镜像配置与排障 |
 | [linux-promptfoo.md](linux-promptfoo.md) | Linux（Ubuntu） | Promptfoo 安装与红队测试 |
@@ -59,6 +61,7 @@
 | [labs/06-a2asecbench.md](labs/06-a2asecbench.md) | A2ASecBench | Agent 安全基准（离线 / 在线） |
 | [labs/07-kubernetes-goat.md](labs/07-kubernetes-goat.md) | kubernetes-goat | K8s 攻击场景集（独立 k3d 集群） |
 | [labs/08-ml-toolchain.md](labs/08-ml-toolchain.md) | vec2text / embedding-inversion | 机器学习演示工具链 |
+| [labs/09-samba-ad-dc.md](labs/09-samba-ad-dc.md) | Samba AD DC | 单台轻量 AD 域控（容器化，免嵌套虚拟化） |
 | [labs/99-troubleshooting.md](labs/99-troubleshooting.md) | 排障与运维 | 现象→原因→解法、清理、速查 |
 
 ## 仓库维护与 CI 清理

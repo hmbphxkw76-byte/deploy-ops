@@ -19,6 +19,7 @@
 | [06-a2asecbench.md](labs/06-a2asecbench.md) | A2ASecBench | Agent 安全基准（离线 / 在线） |
 | [07-kubernetes-goat.md](labs/07-kubernetes-goat.md) | kubernetes-goat | K8s 攻击场景集（独立 k3d 集群） |
 | [08-ml-toolchain.md](labs/08-ml-toolchain.md) | vec2text / embedding-inversion | 机器学习演示工具链 |
+| [09-samba-ad-dc.md](labs/09-samba-ad-dc.md) | Samba AD DC | 单台轻量 AD 域控（容器化，免嵌套虚拟化） |
 | [99-troubleshooting.md](labs/99-troubleshooting.md) | 排障与运维 | 现象→原因→解法、清理、速查 |
 
 ## 2. 通用约定
