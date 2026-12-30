@@ -43,6 +43,7 @@
 | [kubernetes-cluster-audit.sh](kubernetes-cluster-audit.sh) | Kubernetes（Ubuntu） | 集群健康与凭据一致性只读审计（节点 / Pod / DaemonSet / Argo CD / 凭据同步） |
 | [windows-kubectl.md](windows-kubectl.md) | Windows | 安装 kubectl、取回并配置 kubeconfig 直连集群（含 PowerShell 踩坑与安全） |
 | [windows-strata-cloud-default.md](windows-strata-cloud-default.md) | Windows | Strata 桌面版默认走云 API 模型（幂等补丁脚本 + 验证 / 换机迁移 / 版本更新重打） |
+| [windows-github-push.md](windows-github-push.md) | Windows | GitHub 推送多通道轮询：CLI(git shim，SSH:22 → SSH:443 → HTTPS 逐级降级)、gh CLI 凭证桥接、GitHub Desktop 人工兜底；含幂等装配脚本、推送保险脚本与重装迁移清单 |
 | [ingress/](ingress/) | Kubernetes（Ubuntu） | 上述部署的 values 与清单（ingress-nginx / cert-manager / ClusterIssuer / Argo CD Ingress / 验证脚本） |
 | [others-vscode-claude.md](others-vscode-claude.md) | Windows / Kali | VSCode + Claude Code 接入硅基流动（DeepSeek）的安装与配置 |
 
